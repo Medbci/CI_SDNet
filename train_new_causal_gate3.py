@@ -13,7 +13,7 @@ from sklearn.model_selection import StratifiedKFold, train_test_split
 from sklearn.metrics import accuracy_score, f1_score
 
 # from new.modelV1 import SpectralCausalBrainNetCNN
-from new.modelV1 import SpectralCausalBrainNetCNN
+from modelV1 import SpectralCausalBrainNetCNN
 
 # =========================================================
 # Reproducibility
