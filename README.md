@@ -85,7 +85,7 @@ It writes per-fold and summary results to CSV files.
 The current entry point uses:
 
 ```python
-main(hr=0.3, fr=0.5)
+main(hr=0.4, fr=0.5)
 ```
 
 Ensure that this configuration matches the trained model. In particular, verify `DATA_DIR`, `CSV_PATH`, `SAVE_DIR`, and `CKPT_TEMPLATE`.
