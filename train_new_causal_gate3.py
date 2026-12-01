@@ -735,11 +735,11 @@ class FCDataset(Dataset):
 
 
 def name_label():
-    dst = r"/home/med_bci/ltt/abide1/FCS2/*.npy"
+    dst = r"/path/*.npy"
     all_path = glob.glob(dst)
     X, labels = [], []
 
-    csv_path = "/home/med_bci/ltt/abide1/CSV/all_phenotypic.csv"
+    csv_path = "/path/all_phenotypic.csv"
     label_map = {}
     with open(csv_path, mode="r", encoding="gbk") as file1:
         reader = csv.reader(file1)
@@ -774,7 +774,7 @@ def name_label():
 
 def main(hr, fr):
         DEVICE = torch.device("cuda:1" if torch.cuda.is_available() else "cpu")
-        SAVE_DIR = "/home/med_bci/ltt/abide1/1113path/"
+        SAVE_DIR = "/paths/pth/"
         os.makedirs(SAVE_DIR, exist_ok=True)
         print("\n" + "#" * 20+f'now spec={hr}, fusion={fr}'+"#" * 20)
         set_seed(42)
@@ -847,6 +847,6 @@ if __name__ == "__main__":
     # hrs = [0.1,0.2,0.3,0.4,0.5]
     # for fr in frs:
     # for hr in hrs:
-                main(hr=0.3, fr=0.5)
+                main(hr=0.4, fr=0.5)
 
 
