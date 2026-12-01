@@ -819,7 +819,7 @@ def main(hr, fr):
                 fold_pth = os.path.join(SAVE_DIR, f"x_all_spec={hr}_fusion={fr}_causal_spectral_best_model_fold_{fold + 1}.pth")
 
 
-                for epoch in range(50):
+                for epoch in range(100):
                     train_loss = train(model, train_loader, optimizer, DEVICE, hr,fr,epoch=epoch + 1)
                     val_acc = evaluate(model, val_loader, DEVICE, use_fusion=False)
                     print(f"epoch {epoch + 1} 完成! 训练集loss: {train_loss:.4f}, 验证集 acc: {val_acc:.4f}")
