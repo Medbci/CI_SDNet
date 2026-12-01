@@ -28,9 +28,9 @@ from modelV1 import SpectralCausalBrainNetCNN
 
 DEVICE = torch.device("cuda:2" if torch.cuda.is_available() else "cpu")
 
-DATA_DIR = "/home/med_bci/ltt/abide1/FCS2/*.npy"
-CSV_PATH = "/home/med_bci/ltt/abide1/CSV/all_phenotypic.csv"
-SAVE_DIR = "/home/med_bci/ltt/abide1/1113path/"
+DATA_DIR = "/path/FCS2/*.npy"
+CSV_PATH = "/path/CSV/all_phenotypic.csv"
+SAVE_DIR = "/path/abide1/pth/"
 
 N_SPLITS = 10
 BATCH_SIZE = 32
@@ -38,12 +38,8 @@ SEED = 42
 NUM_CLASSES = 2
 D = 116
 
-# This should match the checkpoint naming format used during training:
-# f"yy3_{hr}_{fr}_causal_spectral_best_model_fold_{fold + 1}.pth"
-# CKPT_TEMPLATE = "y3_{hr}_{fr}_causal_spectral_best_model_fold_{fold}.pth"  #模型完整体
-#/home/med_bci/ltt/abide1/new_pth/kkiew_spec=0.1_fusion=0.4_causal_spectral_best_model_fold_1.pth
-CKPT_TEMPLATE = "/home/med_bci/ltt/abide1/1113path/x_all_spec=0.4_fusion=0.5_causal_spectral_best_model_fold_{fold}.pth"
-#s              all_spec%3D0.4_fusion%3D0.1_causal_spectral_best_model_fold_1.pth
+CKPT_TEMPLATE = "/path/pth/best_model_fold_{fold}.pth"
+
 # Set the hyperparameters you want to test here.
 HR_LIST = [0.4]
 FR_LIST = [0.1]
